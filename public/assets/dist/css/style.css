@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap");
+
+:root {
+    --primary: #2d5da2;
+    --secondary: #e83012;
+    --third: #f5ce20;
+    --fourth: #d9cc77;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.notif {
+    background-color: var(--primary);
+}
+
+.notif ul li {
+    display: inline-block;
+    margin: 5px 5px 0 5px;
+    place-items: center;
+}
+
+.notif a {
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+}
+
+.notif i {
+    color: white;
+}
+
+/* navbar */
+
+.navbar img {
+    width: 70%;
+}
+
+.navbar a {
+    font-size: 12px;
+}
+
+/* partner */
+
+.partner {
+    margin: 50px 0;
+}
+
+.judul {
+    font-weight: bold;
+    margin: 30px 0;
+}
+
+.judul2 {
+    font-weight: bold;
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* Roadmap */
+.roadmap {
+    background-color: var(--primary);
+    padding: 40px 0;
+}
+
+.roadmap .card-header {
+    background-color: var(--fourth);
+}
+
+.roadmap h6 {
+    font-weight: bold;
+}
+
+.roadmap .card-body li,
+.jurusan li {
+    font-size: 12px;
+}
+
+.jurusan .card {
+    box-sizing: border-box;
+    height: 85vh;
+}
+
+.jurusan .card img {
+    padding: 30px;
+}
+
+.iklan {
+    margin: 40px 0;
+    padding: 40px 0;
+    background-color: var(--primary);
+    color: white;
+}
+
+.footer {
+    padding: 40px 0;
+    background-color: var(--primary);
+    color: white;
+}
+
+.iklan h6,
+.iklan p,
+.komen label,
+.komen p,
+.footer h5 {
+    font-size: 12px;
+}
+
+.footer p {
+    font-size: 10px;
+}
+
+.komen h5 {
+    font-weight: bold;
+}
+
+.footer ul li {
+    font-size: 10px;
+    margin-left: -30px;
+    list-style: none;
+    margin-bottom: 5px;
+}
+
+.footer ul li a {
+    text-decoration: none;
+    color: white;
+}
